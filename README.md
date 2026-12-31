@@ -29,3 +29,7 @@ If run directly without piped input, it prints a usage message and exits.
 ## How It Works
 
 Each rune read from `stdin` is colored using sine-wave phase offsets for red, green, and blue (`\033[38;2;R;G;Bm`), creating a smooth rainbow gradient across the output.
+
+## Credits
+
+This project is based on the [Go Tutorial: Build a `lolcat` clone](https://flaviocopes.com/go-tutorial-lolcat/) by Flavio Copes.
